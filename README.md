@@ -31,12 +31,5 @@ This Java application generates a sales report for a local mattress company. It 
 - `IProduct` – Defines the calculation methods.
 - `PrintProduct` – Displays the sales report.
 
-## How to Run
-1. Open the project in NetBeans.
-2. Locate `MattressSalesReport.java`.
-3. Run the main class.
-4. Enter the sales figures when prompted.
-5. View the generated sales report.
-
 ## Author
 Student- Nyeleti
